@@ -1,0 +1,9 @@
+# UI
+gradio
+
+# YOLO + plotting (uses torch + torchvision internally)
+ultralytics
+
+torch==2.7.0
+torchvision==0.22.0
+torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cpu
